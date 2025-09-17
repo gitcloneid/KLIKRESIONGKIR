@@ -1,0 +1,307 @@
+{
+  "routes": [
+    {
+      "origin": "Jakarta Pusat, Jakarta",
+      "destination": "Kota Manado, Sulawesi Utara"
+    },
+    {
+      "origin": "Jakarta Pusat, Jakarta",
+      "destination": "Kota Bitung, Sulawesi Utara"
+    },
+    {
+      "origin": "Jakarta Pusat, Jakarta",
+      "destination": "Kota Kotamobagu, Sulawesi Utara"
+    },
+    {
+      "origin": "Jakarta Pusat, Jakarta",
+      "destination": "Kota Tomohon, Sulawesi Utara"
+    },
+    {
+      "origin": "Jakarta Pusat, Jakarta",
+      "destination": "Kabupaten Bolaang Mongondow, Sulawesi Utara"
+    },
+    {
+      "origin": "Jakarta Pusat, Jakarta",
+      "destination": "Kabupaten Bolaang Mongondow Selatan, Sulawesi Utara"
+    },
+    {
+      "origin": "Jakarta Pusat, Jakarta",
+      "destination": "Kabupaten Bolaang Mongondow Timur, Sulawesi Utara"
+    },
+    {
+      "origin": "Jakarta Pusat, Jakarta",
+      "destination": "Kabupaten Bolaang Mongondow Utara, Sulawesi Utara"
+    },
+    {
+      "origin": "Jakarta Pusat, Jakarta",
+      "destination": "Kabupaten Kepulauan Sangihe, Sulawesi Utara"
+    },
+    {
+      "origin": "Jakarta Pusat, Jakarta",
+      "destination": "Kabupaten Kepulauan Siau Tagulandang Biaro, Sulawesi Utara"
+    },
+    {
+      "origin": "Jakarta Pusat, Jakarta",
+      "destination": "Kabupaten Kepulauan Talaud, Sulawesi Utara"
+    },
+    {
+      "origin": "Jakarta Pusat, Jakarta",
+      "destination": "Kabupaten Minahasa, Sulawesi Utara"
+    },
+    {
+      "origin": "Jakarta Pusat, Jakarta",
+      "destination": "Kabupaten Minahasa Selatan, Sulawesi Utara"
+    },
+    {
+      "origin": "Jakarta Pusat, Jakarta",
+      "destination": "Kabupaten Minahasa Tenggara, Sulawesi Utara"
+    },
+    {
+      "origin": "Jakarta Pusat, Jakarta",
+      "destination": "Kabupaten Minahasa Utara, Sulawesi Utara"
+    },
+    {
+      "origin": "Jakarta Barat, Jakarta",
+      "destination": "Kota Manado, Sulawesi Utara"
+    },
+    {
+      "origin": "Jakarta Barat, Jakarta",
+      "destination": "Kota Bitung, Sulawesi Utara"
+    },
+    {
+      "origin": "Jakarta Barat, Jakarta",
+      "destination": "Kota Kotamobagu, Sulawesi Utara"
+    },
+    {
+      "origin": "Jakarta Barat, Jakarta",
+      "destination": "Kota Tomohon, Sulawesi Utara"
+    },
+    {
+      "origin": "Jakarta Barat, Jakarta",
+      "destination": "Kabupaten Bolaang Mongondow, Sulawesi Utara"
+    },
+    {
+      "origin": "Jakarta Barat, Jakarta",
+      "destination": "Kabupaten Bolaang Mongondow Selatan, Sulawesi Utara"
+    },
+    {
+      "origin": "Jakarta Barat, Jakarta",
+      "destination": "Kabupaten Bolaang Mongondow Timur, Sulawesi Utara"
+    },
+    {
+      "origin": "Jakarta Barat, Jakarta",
+      "destination": "Kabupaten Bolaang Mongondow Utara, Sulawesi Utara"
+    },
+    {
+      "origin": "Jakarta Barat, Jakarta",
+      "destination": "Kabupaten Kepulauan Sangihe, Sulawesi Utara"
+    },
+    {
+      "origin": "Jakarta Barat, Jakarta",
+      "destination": "Kabupaten Kepulauan Siau Tagulandang Biaro, Sulawesi Utara"
+    },
+    {
+      "origin": "Jakarta Barat, Jakarta",
+      "destination": "Kabupaten Kepulauan Talaud, Sulawesi Utara"
+    },
+    {
+      "origin": "Jakarta Barat, Jakarta",
+      "destination": "Kabupaten Minahasa, Sulawesi Utara"
+    },
+    {
+      "origin": "Jakarta Barat, Jakarta",
+      "destination": "Kabupaten Minahasa Selatan, Sulawesi Utara"
+    },
+    {
+      "origin": "Jakarta Barat, Jakarta",
+      "destination": "Kabupaten Minahasa Tenggara, Sulawesi Utara"
+    },
+    {
+      "origin": "Jakarta Barat, Jakarta",
+      "destination": "Kabupaten Minahasa Utara, Sulawesi Utara"
+    },
+    {
+      "origin": "Jakarta Timur, Jakarta",
+      "destination": "Kota Manado, Sulawesi Utara"
+    },
+    {
+      "origin": "Jakarta Timur, Jakarta",
+      "destination": "Kota Bitung, Sulawesi Utara"
+    },
+    {
+      "origin": "Jakarta Timur, Jakarta",
+      "destination": "Kota Kotamobagu, Sulawesi Utara"
+    },
+    {
+      "origin": "Jakarta Timur, Jakarta",
+      "destination": "Kota Tomohon, Sulawesi Utara"
+    },
+    {
+      "origin": "Jakarta Timur, Jakarta",
+      "destination": "Kabupaten Bolaang Mongondow, Sulawesi Utara"
+    },
+    {
+      "origin": "Jakarta Timur, Jakarta",
+      "destination": "Kabupaten Bolaang Mongondow Selatan, Sulawesi Utara"
+    },
+    {
+      "origin": "Jakarta Timur, Jakarta",
+      "destination": "Kabupaten Bolaang Mongondow Timur, Sulawesi Utara"
+    },
+    {
+      "origin": "Jakarta Timur, Jakarta",
+      "destination": "Kabupaten Bolaang Mongondow Utara, Sulawesi Utara"
+    },
+    {
+      "origin": "Jakarta Timur, Jakarta",
+      "destination": "Kabupaten Kepulauan Sangihe, Sulawesi Utara"
+    },
+    {
+      "origin": "Jakarta Timur, Jakarta",
+      "destination": "Kabupaten Kepulauan Siau Tagulandang Biaro, Sulawesi Utara"
+    },
+    {
+      "origin": "Jakarta Timur, Jakarta",
+      "destination": "Kabupaten Kepulauan Talaud, Sulawesi Utara"
+    },
+    {
+      "origin": "Jakarta Timur, Jakarta",
+      "destination": "Kabupaten Minahasa, Sulawesi Utara"
+    },
+    {
+      "origin": "Jakarta Timur, Jakarta",
+      "destination": "Kabupaten Minahasa Selatan, Sulawesi Utara"
+    },
+    {
+      "origin": "Jakarta Timur, Jakarta",
+      "destination": "Kabupaten Minahasa Tenggara, Sulawesi Utara"
+    },
+    {
+      "origin": "Jakarta Timur, Jakarta",
+      "destination": "Kabupaten Minahasa Utara, Sulawesi Utara"
+    },
+    {
+      "origin": "Jakarta Selatan, Jakarta",
+      "destination": "Kota Manado, Sulawesi Utara"
+    },
+    {
+      "origin": "Jakarta Selatan, Jakarta",
+      "destination": "Kota Bitung, Sulawesi Utara"
+    },
+    {
+      "origin": "Jakarta Selatan, Jakarta",
+      "destination": "Kota Kotamobagu, Sulawesi Utara"
+    },
+    {
+      "origin": "Jakarta Selatan, Jakarta",
+      "destination": "Kota Tomohon, Sulawesi Utara"
+    },
+    {
+      "origin": "Jakarta Selatan, Jakarta",
+      "destination": "Kabupaten Bolaang Mongondow, Sulawesi Utara"
+    },
+    {
+      "origin": "Jakarta Selatan, Jakarta",
+      "destination": "Kabupaten Bolaang Mongondow Selatan, Sulawesi Utara"
+    },
+    {
+      "origin": "Jakarta Selatan, Jakarta",
+      "destination": "Kabupaten Bolaang Mongondow Timur, Sulawesi Utara"
+    },
+    {
+      "origin": "Jakarta Selatan, Jakarta",
+      "destination": "Kabupaten Bolaang Mongondow Utara, Sulawesi Utara"
+    },
+    {
+      "origin": "Jakarta Selatan, Jakarta",
+      "destination": "Kabupaten Kepulauan Sangihe, Sulawesi Utara"
+    },
+    {
+      "origin": "Jakarta Selatan, Jakarta",
+      "destination": "Kabupaten Kepulauan Siau Tagulandang Biaro, Sulawesi Utara"
+    },
+    {
+      "origin": "Jakarta Selatan, Jakarta",
+      "destination": "Kabupaten Kepulauan Talaud, Sulawesi Utara"
+    },
+    {
+      "origin": "Jakarta Selatan, Jakarta",
+      "destination": "Kabupaten Minahasa, Sulawesi Utara"
+    },
+    {
+      "origin": "Jakarta Selatan, Jakarta",
+      "destination": "Kabupaten Minahasa Selatan, Sulawesi Utara"
+    },
+    {
+      "origin": "Jakarta Selatan, Jakarta",
+      "destination": "Kabupaten Minahasa Tenggara, Sulawesi Utara"
+    },
+    {
+      "origin": "Jakarta Selatan, Jakarta",
+      "destination": "Kabupaten Minahasa Utara, Sulawesi Utara"
+    },
+    {
+      "origin": "Jakarta Utara, Jakarta",
+      "destination": "Kota Manado, Sulawesi Utara"
+    },
+    {
+      "origin": "Jakarta Utara, Jakarta",
+      "destination": "Kota Bitung, Sulawesi Utara"
+    },
+    {
+      "origin": "Jakarta Utara, Jakarta",
+      "destination": "Kota Kotamobagu, Sulawesi Utara"
+    },
+    {
+      "origin": "Jakarta Utara, Jakarta",
+      "destination": "Kota Tomohon, Sulawesi Utara"
+    },
+    {
+      "origin": "Jakarta Utara, Jakarta",
+      "destination": "Kabupaten Bolaang Mongondow, Sulawesi Utara"
+    },
+    {
+      "origin": "Jakarta Utara, Jakarta",
+      "destination": "Kabupaten Bolaang Mongondow Selatan, Sulawesi Utara"
+    },
+    {
+      "origin": "Jakarta Utara, Jakarta",
+      "destination": "Kabupaten Bolaang Mongondow Timur, Sulawesi Utara"
+    },
+    {
+      "origin": "Jakarta Utara, Jakarta",
+      "destination": "Kabupaten Bolaang Mongondow Utara, Sulawesi Utara"
+    },
+    {
+      "origin": "Jakarta Utara, Jakarta",
+      "destination": "Kabupaten Kepulauan Sangihe, Sulawesi Utara"
+    },
+    {
+      "origin": "Jakarta Utara, Jakarta",
+      "destination": "Kabupaten Kepulauan Siau Tagulandang Biaro, Sulawesi Utara"
+    },
+    {
+      "origin": "Jakarta Utara, Jakarta",
+      "destination": "Kabupaten Kepulauan Talaud, Sulawesi Utara"
+    },
+    {
+      "origin": "Jakarta Utara, Jakarta",
+      "destination": "Kabupaten Minahasa, Sulawesi Utara"
+    },
+    {
+      "origin": "Jakarta Utara, Jakarta",
+      "destination": "Kabupaten Minahasa Selatan, Sulawesi Utara"
+    },
+    {
+      "origin": "Jakarta Utara, Jakarta",
+      "destination": "Kabupaten Minahasa Tenggara, Sulawesi Utara"
+    },
+    {
+      "origin": "Jakarta Utara, Jakarta",
+      "destination": "Kabupaten Minahasa Utara, Sulawesi Utara"
+    }
+  ],
+  "weights": [
+    1
+  ]
+}

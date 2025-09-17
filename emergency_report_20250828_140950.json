@@ -1,0 +1,32 @@
+{
+  "FatalError": {
+    "ErrorType": 0,
+    "StatusCode": 403,
+    "ErrorMessage": "API Balance is empty - Please top up to continue",
+    "ResponseContent": "{\"message\":\"Your balance is empty. Please top up to continue using the service.\"}",
+    "Timestamp": "2025-08-28T14:09:50.3896616+07:00",
+    "RouteInfo": "Jakarta Pusat, Jakarta -> Kota Surabaya, Jawa Timur (1kg)"
+  },
+  "ProcessingStats": {
+    "ProcessedCombinations": 1,
+    "TotalCombinations": 190,
+    "Progress": 0.5263157894736842,
+    "ProcessingTime": "00:00:03.5724872"
+  },
+  "DataStats": {
+    "TotalPricingRecords": 0,
+    "SavedRecords": 0,
+    "DuplicateRecords": 0,
+    "UpdatedRecords": 0,
+    "EnrichedRecords": 0,
+    "FailedRecords": 0
+  },
+  "Errors": {
+    "LocationErrors": [],
+    "ApiErrors": [
+      "FATAL ERROR: API Balance is empty - Please top up to continue (Route: Jakarta Pusat, Jakarta -> Kota Surabaya, Jawa Timur (1kg))"
+    ],
+    "DatabaseErrors": []
+  },
+  "Timestamp": "2025-08-28T14:09:50.3987946+07:00"
+}
